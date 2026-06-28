@@ -1,0 +1,238 @@
+[
+  {
+    "id": 1,
+    "title": "Forza Horizon 5",
+    "genre": "Corrida",
+    "rating": 9.2,
+    "year": 2021,
+    "developer": "Playground Games",
+    "platforms": [
+      "PC",
+      "Xbox Series X",
+      "Xbox One"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/header.jpg",
+    "cover": [
+      "#7C3AED",
+      "#2563EB"
+    ],
+    "description": "Explore os cenários vibrantes e em constante evolução do México em um mundo aberto repleto de carros lendários. Dirija, derrape e participe de eventos espetaculares neste que é um dos maiores jogos de corrida da atualidade."
+  },
+  {
+    "id": 2,
+    "title": "Hollow Knight",
+    "genre": "Aventura / Metroidvania",
+    "rating": 9.4,
+    "year": 2017,
+    "developer": "Team Cherry",
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "PlayStation 4",
+      "Xbox One"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/header.jpg",
+    "cover": [
+      "#059669",
+      "#065F46"
+    ],
+    "description": "Desça às profundezas de Hallownest, um vasto reino subterrâneo em ruínas. Um metroidvania desenhado à mão, com combate desafiador, exploração profunda e uma atmosfera melancólica inesquecível."
+  },
+  {
+    "id": 3,
+    "title": "Stardew Valley",
+    "genre": "Simulação",
+    "rating": 9.5,
+    "year": 2016,
+    "developer": "ConcernedApe",
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "PlayStation 4",
+      "Xbox One",
+      "Mobile"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg",
+    "cover": [
+      "#D97706",
+      "#B45309"
+    ],
+    "description": "Herde a velha fazenda do seu avô e comece uma nova vida no campo. Plante, crie animais, faça amizades, explore cavernas e descubra os segredos do Vale do Pelicano neste aconchegante simulador de fazenda."
+  },
+  {
+    "id": 4,
+    "title": "Cyberpunk 2077",
+    "genre": "Ação / RPG",
+    "rating": 8.8,
+    "year": 2020,
+    "developer": "CD PROJEKT RED",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series X"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+    "cover": [
+      "#DB2777",
+      "#7C3AED"
+    ],
+    "description": "Viva como V, um mercenário em Night City, uma megalópole obcecada por poder, glamour e modificações corporais. Um RPG de ação em mundo aberto com uma narrativa intensa e liberdade de escolha."
+  },
+  {
+    "id": 5,
+    "title": "Portal 2",
+    "genre": "Puzzle",
+    "rating": 9.6,
+    "year": 2011,
+    "developer": "Valve",
+    "platforms": [
+      "PC",
+      "PlayStation 3",
+      "Xbox 360"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/620/header.jpg",
+    "cover": [
+      "#0891B2",
+      "#0E7490"
+    ],
+    "description": "Resolva quebra-cabeças mentais com a icônica arma de portais. Com humor afiado, personagens memoráveis e um modo cooperativo genial, é considerado um dos melhores jogos de puzzle já feitos."
+  },
+  {
+    "id": 6,
+    "title": "Stellaris",
+    "genre": "Estratégia",
+    "rating": 8.7,
+    "year": 2016,
+    "developer": "Paradox Development Studio",
+    "platforms": [
+      "PC",
+      "PlayStation 4",
+      "Xbox One"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/281990/header.jpg",
+    "cover": [
+      "#4F46E5",
+      "#1E3A8A"
+    ],
+    "description": "Comande um império galáctico e explore o espaço profundo neste grande jogo de estratégia 4X. Pesquise tecnologias, faça diplomacia, colonize planetas e enfrente ameaças cósmicas imprevisíveis."
+  },
+  {
+    "id": 7,
+    "title": "Elden Ring",
+    "genre": "RPG / Soulslike",
+    "rating": 9.5,
+    "year": 2022,
+    "developer": "FromSoftware",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series X"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
+    "cover": [
+      "#E11D48",
+      "#9D174D"
+    ],
+    "description": "Erga-se, Maculado, e percorra as Terras Intermédias em um vasto mundo aberto criado por Hidetaka Miyazaki e George R. R. Martin. Combate desafiador, exploração épica e uma das maiores obras do gênero soulslike."
+  },
+  {
+    "id": 8,
+    "title": "Subnautica",
+    "genre": "Aventura / Sobrevivência",
+    "rating": 9,
+    "year": 2018,
+    "developer": "Unknown Worlds Entertainment",
+    "platforms": [
+      "PC",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/264710/header.jpg",
+    "cover": [
+      "#0D9488",
+      "#155E75"
+    ],
+    "description": "Após cair em um planeta oceânico alienígena, mergulhe para sobreviver. Construa bases submarinas, colete recursos e descubra os mistérios das profundezas em uma aventura de sobrevivência única e imersiva."
+  },
+  {
+    "id": 9,
+    "title": "Spiritfarer",
+    "genre": "Aventura / Simulação",
+    "rating": 9.1,
+    "year": 2020,
+    "developer": "Thunder Lotus",
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "PlayStation 4",
+      "Xbox One"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/972660/header.jpg",
+    "cover": [
+      "#E11D48",
+      "#9D174D"
+    ],
+    "description": "Como uma barqueira das almas, cuide de espíritos em sua jornada final antes de partirem. Um jogo de gestão acolhedor e emocionante sobre despedidas, com arte desenhada à mão de tirar o fôlego."
+  },
+  {
+    "id": 10,
+    "title": "Hades",
+    "genre": "Ação / Roguelike",
+    "rating": 9.3,
+    "year": 2020,
+    "developer": "Supergiant Games",
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "PlayStation 5",
+      "Xbox Series X"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/header.jpg",
+    "cover": [
+      "#9333EA",
+      "#C026D3"
+    ],
+    "description": "Desafie o deus dos mortos enquanto luta para sair do Submundo grego. Um roguelike de ação aclamado, com combate viciante, bênçãos dos deuses do Olimpo e uma narrativa que evolui a cada tentativa."
+  },
+  {
+    "id": 11,
+    "title": "Celeste",
+    "genre": "Plataforma",
+    "rating": 9.4,
+    "year": 2018,
+    "developer": "Maddy Makes Games",
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "PlayStation 4",
+      "Xbox One"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/504230/header.jpg",
+    "cover": [
+      "#0891B2",
+      "#0E7490"
+    ],
+    "description": "Ajude Madeline a escalar a Montanha Celeste enfrentando seus próprios desafios internos. Um jogo de plataforma preciso e desafiador, com uma história sensível sobre ansiedade e superação."
+  },
+  {
+    "id": 12,
+    "title": "No Man's Sky",
+    "genre": "Espaço / Exploração",
+    "rating": 8.5,
+    "year": 2016,
+    "developer": "Hello Games",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series X",
+      "Nintendo Switch"
+    ],
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/275850/header.jpg",
+    "cover": [
+      "#4F46E5",
+      "#1E3A8A"
+    ],
+    "description": "Explore um universo praticamente infinito com bilhões de planetas gerados proceduralmente. Voe entre estrelas, descubra criaturas alienígenas e construa sua jornada espacial do seu jeito."
+  }
+]
